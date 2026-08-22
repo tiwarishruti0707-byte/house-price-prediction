@@ -7,8 +7,7 @@ import pandas as pd
 import joblib
 import os
 
-BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODEL_DIR = os.path.join(BASE, "Model")
+MODEL_DIR = os.path.dirname(os.path.abspath(__file__))
 
 st.set_page_config(page_title="House Price Predictor", page_icon="🏠", layout="centered")
 
